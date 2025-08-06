@@ -1,0 +1,20 @@
+{
+  "AuthLogin_title": "Hello there",
+  "AuthLogin_sub": "Login to your Dacash Agent Account",
+  "AuthLogin_btn": "Continue",
+  "AuthLoginEmail_error": "Enter email",
+  "AuthLoginPhoneRequired_Error": "Phone Number is Required",
+  "AuthPin_title": "Enter Pin",
+  "AuthPin_sub": "Input your correct pin",
+  "AuthPin_btn": "Login",
+  "AuthReset_title": "Set Pin",
+  "AuthReset_sub": "Set-up your 4-digit s pin",
+  "AuthReset_btn": "Set Pin",
+  "AuthConfirm_title": "Confirm Pin",
+  "AuthConfirm_sub": "Confirm your 4-digit pin",
+  "AuthConfirm_btn": "Confirm Pin",
+  "AuthVerify_title": "OTP Verification",
+  "AuthVerify_sub": "Kindly contact your customer care for reset Pin Otp and please enter the OTP to verify your account",
+  "AuthVerify_btn": "Verify",
+  "AuthQuote_btnSend": "Send Now"
+}

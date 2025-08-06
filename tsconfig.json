@@ -1,3 +1,27 @@
 {
+  "include": [
+    "**/*",
+    "nativewind-env.d.ts"
+  ],
+  "compilerOptions": {
+    "jsx": "react",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "__storage": [
+        "./storage.config.ts"
+      ],
+      "__node": [
+        "./node_modules"
+      ],
+      "__mocks/*": [
+        "./__tests__/__mocks__/*"
+      ],
+      "__tests/*": [
+        "./__tests__/*"
+      ]
+    }
+  },
   "extends": "@react-native/typescript-config"
 }
